@@ -173,7 +173,7 @@ const Index = () => {
                 <span className="font-mono text-sm text-gray-400">Feb 2026</span>
               </div>
               <p className="font-mono text-sm text-gray-400 mb-1">
-                <a href="https://github.com/harry23yu/autikit" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
+                <a href="https://github.com/harry23yu/autikit" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a> | <a href="https://www.youtube.com/watch?v=lBE_njZgwpY" target="_blank" rel="noopener noreferrer" className="hover:underline">Demo</a>
               </p>
               <p className="font-mono text-sm text-gray-600">
                 Placed 6th out of 125 hackers at Anthropic's Claude Code Portland hackathon by building AutiKit, an interactive coach for autistic individuals to manage sensory, communication, and task-initiation challenges.
@@ -213,7 +213,7 @@ const Index = () => {
                 <span className="font-mono text-sm text-gray-400">Aug 2025</span>
               </div>
               <p className="font-mono text-sm text-gray-400 mb-1">
-                <a href="https://github.com/harry23yu/PodcastTranscriber" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
+                <a href="https://github.com/harry23yu/PodcastTranscriber" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a> | <a href="https://www.youtube.com/watch?v=nFkNUwW8KEE" target="_blank" rel="noopener noreferrer" className="hover:underline">Demo</a>
               </p>
               <p className="font-mono text-sm text-gray-600">
                 Built a podcast transcription tool that uses AssemblyAI and OpenAI's GPT-4o-mini model to transcribe Spotify episodes into clean text with optional ad removal. The tool also lets users download transcriptions as PDFs with speaker labels and optional timestamps.
