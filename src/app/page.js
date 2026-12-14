@@ -160,7 +160,27 @@ const Index = () => {
           <h2 className="text-xl font-bold mb-3">Projects</h2>
           <div className="space-y-5">
 
-          <div>
+            <div>
+              <div className="flex justify-between items-baseline">
+                <a
+                  href="https://www.neurocontext.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold hover:underline"
+                >
+                  NeuroContext
+                </a>
+                <span className="font-mono text-sm text-gray-400">Aug 2026-Oct 2026</span>
+              </div>
+              <p className="font-mono text-sm text-gray-400 mb-1">
+                <a href="https://github.com/harry23yu/neurocontext" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
+              </p>
+              <p className="font-mono text-sm text-gray-600">
+                Developed and built NeuroContext from scratch. NeuroContext is a freemium SaaS tool that uses the Claude API to explain implicit language like idioms, sarcasm, and social cues, as well as summarize longer text and PDFs. Built for neurodivergent people who think in literal terms, English language learners who are not familiar with implicit language, and students who want to understand texts better with instant explanations.
+              </p>
+            </div>
+
+            <div>
               <div className="flex justify-between items-baseline">
                 <a
                   href="https://github.com/harry23yu/stillgate"
