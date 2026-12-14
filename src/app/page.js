@@ -27,7 +27,7 @@ const Index = () => {
               >
                 <Mail className="h-5 w-5" />
               </a>
-<a
+              <a
                 href="https://www.linkedin.com/in/harry23yu/"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -160,6 +160,26 @@ const Index = () => {
           <h2 className="text-xl font-bold mb-3">Projects</h2>
           <div className="space-y-5">
 
+          <div>
+              <div className="flex justify-between items-baseline">
+                <a
+                  href="https://github.com/harry23yu/stillgate"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold hover:underline"
+                >
+                  StillGate
+                </a>
+                <span className="font-mono text-sm text-gray-400">Oct 2026</span>
+              </div>
+              <p className="font-mono text-sm text-gray-400 mb-1">
+                <a href="https://github.com/harry23yu/stillgate" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a> | <a href="https://devpost.com/software/still-gate" target="_blank" rel="noopener noreferrer" className="hover:underline">DevPost</a>
+              </p>
+              <p className="font-mono text-sm text-gray-600">
+                Built StillGate with three other teammates at Cal Hacks 13.0 (UC Berkeley's flagship hackathon), a sensory-aware airport travel app for neurodivergent and sensory-sensitive travelers.
+              </p>
+            </div>
+
             <div>
               <div className="flex justify-between items-baseline">
                 <a
@@ -233,7 +253,7 @@ const Index = () => {
                 <span className="font-mono text-sm text-gray-400">Jun 2024 - Aug 2024</span>
               </div>
               <p className="font-mono text-sm text-gray-600">
-                Using Unity and C#, developed an educational video game at the Qualcomm Institute designed to help neurodiverse individuals build coordination and social skills.
+                Developed an educational video game using Unity and C# at the Qualcomm Institute designed to help neurodiverse individuals build coordination and social skills.
               </p>
             </div>
 
