@@ -170,7 +170,7 @@ const Index = () => {
                 >
                   NeuroContext
                 </a>
-                <span className="font-mono text-sm text-gray-400">Aug 2026-Oct 2026</span>
+                <span className="font-mono text-sm text-gray-400">Aug 2026 - Oct 2026</span>
               </div>
               <p className="font-mono text-sm text-gray-400 mb-1">
                 <a href="https://github.com/harry23yu/neurocontext" target="_blank" rel="noopener noreferrer" className="hover:underline">GitHub</a>
@@ -297,6 +297,36 @@ const Index = () => {
           </div>
         </section>
 
+        {/* Publications */}
+        <section className="mb-10">
+          <h2 className="text-xl font-bold mb-3">Publications</h2>
+          <div className="space-y-5">
+
+            <div>
+              <div className="flex justify-between items-baseline gap-4">
+                <a
+                  href="https://arxiv.org/abs/2611.04073"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-bold hover:underline"
+                >
+                  Computer-Use Agents Gain Little Benefit from a World Model When Conditioned on Tutorials
+                </a>
+                <span className="font-mono text-sm text-gray-400 whitespace-nowrap">Nov 2026</span>
+              </div>
+              <p className="font-mono text-sm text-gray-500 mt-1">
+                Authors: Anh (Joe) Nguyen, Tianyi Xu*, Phat Tran*, <span className="font-bold text-gray-900">Harry Yu*</span>, Huazheng Wang, Stefan Lee (*Equal contribution)
+              </p>
+              <p className="font-mono text-sm text-gray-400 mb-2">
+                arXiv preprint · Under review at NAACL 2027
+              </p>
+              <p className="font-mono text-sm text-gray-600">
+                Computer-use agents are AI systems that complete tasks by operating software with clicks and keystrokes. We tested whether a world model, which predicts the outcome of an action before it is taken, still helps these agents when they already have a task tutorial. It provided little benefit, even when the agent was shown the actual next screen. This suggests that performance gains come mainly from the tutorial and from a "judge" model that selects the best proposed action.
+              </p>
+            </div>
+
+          </div>
+        </section>
 
       </div>
     </div>
