@@ -13,7 +13,7 @@ const Index = () => {
           <div className="flex-1">
             <h1 className="text-3xl font-bold mb-2">Harry Yu</h1>
             <p className="font-mono text-sm text-gray-500 mb-1">
-              CS Student &amp; Aspiring Software Engineer
+              Software Engineer &amp; AI Researcher | Oregon State Honors College '27
             </p>
             <p className="font-mono text-sm text-gray-400 flex items-center gap-1 mb-4">
               <MapPin className="h-3 w-3" />
