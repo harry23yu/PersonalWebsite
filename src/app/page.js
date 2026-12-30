@@ -3,6 +3,16 @@
 import Image from "next/image";
 import { Github, Linkedin, Mail, MapPin } from "lucide-react";
 
+// Dotted-underlined text that shows a photo or video on hover (or on tap)
+const HoverPreview = ({ label, width, children }) => (
+  <span tabIndex={0} className="group relative cursor-help underline decoration-dotted underline-offset-4">
+    {label}
+    <span className={`invisible group-hover:visible group-focus:visible absolute bottom-full left-1/2 -translate-x-1/2 mb-2 ${width} max-w-[80vw] z-10 block rounded-lg border border-gray-200 bg-white p-1 shadow-lg`}>
+      {children}
+    </span>
+  </span>
+);
+
 const Index = () => {
   return (
     <div className="min-h-screen bg-white text-gray-900">
@@ -59,29 +69,8 @@ const Index = () => {
         {/* About */}
         <section className="mb-10">
           <h2 className="text-xl font-bold mb-3">About</h2>
-          <p className="font-mono text-sm text-gray-600 leading-relaxed mb-3">
-            I am currently interning as a full-stack developer at VetsEZ and studying computer science at Oregon State University's Honors College. In the past, two of my most formative engineering experiences were at Abby Care, a healthcare startup, and the Qualcomm Institute. At Abby Care, I built full-stack features across internal tooling and user-facing products, and developed a Python system integrating Zoom and Google Drive APIs to automatically fetch, upload, and delete recordings, streamlining the company's video workflow. At the Qualcomm Institute, I served as lead programmer on a team that built Draggin' Eggs, an educational video game designed to help neurodiverse individuals develop coordination and social skills.
-          </p>
           <p className="font-mono text-sm text-gray-600 leading-relaxed">
-            In my free time, my hobbies include watching the NBA (go LeBron!), exercising, traveling, and learning new AI tools. I also enjoy playing <em>The World's Hardest Game</em> series — my personal bests for WHG3 and WHG4 are{" "}
-            <a
-              href="https://www.youtube.com/watch?v=xddAxg-IM00"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:no-underline"
-            >
-              332
-            </a>{" "}
-            and{" "}
-            <a
-              href="https://www.youtube.com/watch?v=LcKlJjXf7gE"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:no-underline"
-            >
-              78
-            </a>{" "}
-            deaths, respectively.
+            I am currently interning as a full-stack developer at VetsEZ and studying computer science at Oregon State University's Honors College. In the past, two of my most formative engineering experiences were at Abby Care, a healthcare startup, and the Qualcomm Institute. At Abby Care, I built full-stack features across internal tooling and user-facing products, and developed a Python system integrating Zoom and Google Drive APIs to automatically fetch, upload, and delete recordings, streamlining the company's video workflow. At the Qualcomm Institute, I served as lead programmer on a team that built Draggin' Eggs, an educational video game designed to help neurodiverse individuals develop coordination and social skills.
           </p>
         </section>
 
@@ -326,6 +315,29 @@ const Index = () => {
             </div>
 
           </div>
+        </section>
+
+        {/* Fun Facts */}
+        <section className="mb-10">
+          <h2 className="text-xl font-bold mb-3">Fun Facts</h2>
+          <ul className="list-disc pl-5 mt-3 space-y-1 font-mono text-sm text-gray-600 leading-relaxed">
+            <li>One of my favorite computer game series is <em>The World's Hardest Game</em> — my personal bests for WHG3 and WHG4 are{" "}
+            <a href="https://www.youtube.com/watch?v=xddAxg-IM00" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">332</a>{" "}
+            and{" "}<a href="https://www.youtube.com/watch?v=LcKlJjXf7gE" target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">78</a>{" "}
+            deaths, respectively.</li>
+            <li>I have watched my favorite NBA player, LeBron James, play in person twice (once in <HoverPreview label="2025" width="w-80">
+              <video src="/LeBron-2025.mp4" autoPlay muted loop playsInline className="w-full rounded" />
+            </HoverPreview> and once in <HoverPreview label="2026" width="w-[28rem]">
+              <img src="/LeBron-2026.png" alt="LeBron James playing in 2026" className="w-full rounded" />
+            </HoverPreview>).</li>
+            <li>I love traveling. Geography has always fascinated me.
+              <ul className="list-[circle] pl-10">
+                <li>City that I most want to visit: Dubai</li>
+                <li>Country that I most want to visit: Italy</li>
+                <li>A niche country that I want to visit: Ethiopia (Lalibela's rock-hewn churches and the Danakil Depression)</li>
+              </ul>
+            </li>
+          </ul>
         </section>
 
       </div>
